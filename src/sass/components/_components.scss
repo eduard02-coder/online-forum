@@ -1,0 +1,23 @@
+@use '../base' as *;
+@use '../abstracts/mixins' as *;
+@use '../abstracts/icomoon' as *;
+@use './buttons' as *;
+
+@mixin anchor {
+  color: inherit;
+  text-decoration: inherit;
+
+  &:hover {
+    @include transition;
+
+    color: black;
+    text-shadow: white 0 0 10px;
+  }
+}
+
+@mixin ul-links {
+  list-style: none;
+  > li > a {
+    @include anchor();
+  }
+}
